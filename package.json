@@ -26,7 +26,8 @@
 		"bn.js": ">=5.2.3",
 		"serialize-javascript": "^7.0.3",
 		"yauzl": "^3.2.1",
-		"http-proxy-middleware": "^2.0.10"
+		"http-proxy-middleware": "^2.0.10",
+		"websocket-driver": "^0.8.3"
 	},
 	"devDependencies": {
 		"@wordpress/scripts": "^36.0.0",
